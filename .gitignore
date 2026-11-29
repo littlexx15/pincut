@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+
+# Model weights (~84MB) are excluded from Git & Cloudflare Pages 25MB file limit.
+# Upload public/models/ to free Cloudflare R2 and set VITE_MODEL_BASE_URL in Cloudflare Pages.
+public/models/

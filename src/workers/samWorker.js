@@ -60,7 +60,7 @@ function configureEnv(remoteHost) {
     // Production fallback if R2 is not configured yet
     env.allowLocalModels = false;
     env.allowRemoteModels = true;
-    env.remoteHost = activeHost === 'local' ? 'https://huggingface.co/' : activeHost;
+    env.remoteHost = activeHost === 'local' ? 'https://hf-mirror.com/' : activeHost;
     env.remotePathTemplate = '{model}/resolve/{revision}/';
   }
 }
